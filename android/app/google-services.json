@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "633256696495",
+    "project_id": "trivia-quiz-c6507",
+    "storage_bucket": "trivia-quiz-c6507.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:633256696495:android:c30de5397b22c66ec7125a",
+        "android_client_info": {
+          "package_name": "com.example.trivia"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "633256696495-lbo6p73lggmqi9kvpu01ncrsq743vk6f.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5TRLzDiekDVakcbceirml6bQFuvPCMc4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "633256696495-lbo6p73lggmqi9kvpu01ncrsq743vk6f.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
